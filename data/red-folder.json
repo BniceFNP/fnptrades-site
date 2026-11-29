@@ -1,18 +1,24 @@
 {
- "updated": "2026-11-22T11:18:49Z",
+ "updated": "2026-11-29T07:22:20Z",
  "source": "ForexFactory calendar, USD, high impact",
  "events": [
   {
-   "title": "Core PCE Price Index m/m",
-   "date": "2026-11-25T08:30:00-05:00",
+   "title": "Average Hourly Earnings m/m",
+   "date": "2026-12-04T08:30:00-05:00",
    "forecast": "0.3%",
-   "previous": "0.3%"
+   "previous": "0.4%"
   },
   {
-   "title": "Prelim GDP q/q",
-   "date": "2026-11-25T08:30:00-05:00",
-   "forecast": "3.5%",
-   "previous": "3.4%"
+   "title": "Non-Farm Employment Change",
+   "date": "2026-12-04T08:30:00-05:00",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "title": "Unemployment Rate",
+   "date": "2026-12-04T08:30:00-05:00",
+   "forecast": "4.1%",
+   "previous": "4.1%"
   }
  ]
 }
