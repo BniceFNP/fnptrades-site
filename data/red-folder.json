@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:30:00Z",
+ "updated": "2026-12-02T15:05:46Z",
  "source": "ForexFactory calendar, USD, high impact",
  "events": [
   {
@@ -11,7 +11,7 @@
   {
    "title": "Non-Farm Employment Change",
    "date": "2026-12-04T08:30:00-05:00",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K"
   },
   {
